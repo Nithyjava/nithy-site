@@ -10,9 +10,10 @@ import {
   BlogPost, 
   Testimonial 
 } from '../types';
+import profile from "../data/profile.png";
 
 export const personalInfo: PersonalInfo = {
-  name: "Nithyananthan A",
+  name: "Nithyananthan",
   title: "Full Stack Java & JavaScript Developer",
   subtitle: "Architecting scalable web platforms, JWT-secured microservices, and AI RAG integrations with Java Spring Boot, Node.js, React.js & Next.js.",
   summary: "Full Stack Java and JavaScript Developer with 1.5+ years of experience designing and delivering scalable web applications using Java, Spring Boot, Node.js, React.js, and Next.js. Skilled in building secure REST APIs, JWT-based authentication, and microservices architectures, with hands-on experience integrating AI-driven features using LangChain and Retrieval-Augmented Generation (RAG). Experienced in containerized deployments with Docker and Kubernetes, CI/CD automation, and cloud hosting on AWS EC2 and GCP. Strong problem-solving ability with a track record of improving application performance by up to 40% and reducing API latency by 30% through optimized, production-ready engineering.",
@@ -29,7 +30,7 @@ export const personalInfo: PersonalInfo = {
   linkedin: "https://linkedin.com/in/nithyananthan-a",
   portfolio: "https://nithyananthan.dev",
   resumeUrl: "/resume.pdf",
-  avatarUrl: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+  avatarUrl: profile,
   yearsExperience: 1.5,
   projectsCompleted: 10,
   satisfiedClients: 8,

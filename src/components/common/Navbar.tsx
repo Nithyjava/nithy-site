@@ -70,17 +70,17 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAtsResume }) => {
           ? 'glass-panel border-b border-white/10 shadow-2xl backdrop-blur-md' 
           : 'bg-transparent'
       }`}>
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex gap-2 items-center justify-between">
           
           {/* Animated Logo */}
-          <Link to="/" className="flex items-center gap-2.5 group">
+          <Link to="/" className="flex items-center gap-5.5 group ">
             <div className="relative w-9 h-9 rounded-xl bg-gradient-to-br from-purple-600 via-blue-600 to-cyan-500 p-0.5 shadow-lg shadow-purple-500/20 group-hover:shadow-cyan-500/40 transition-shadow">
               <div className="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center">
                 <Code2 className="w-5 h-5 text-cyan-400 group-hover:rotate-12 transition-transform duration-300" />
               </div>
             </div>
             <div>
-              <span className="font-extrabold text-lg tracking-tight gradient-text">
+              <span className="font-extrabold text-lg tracking-tight gradient-text ">
                 {personalInfo.name}
               </span>
               <div className="flex items-center gap-1.5 text-[10px] text-gray-400">
